@@ -1,5 +1,5 @@
 <template>
-  <div class="ve-bar" ref="canvas"></div>
+  <div :style="canvasStyle" ref="canvas"></div>
 </template>
 
 <script>
